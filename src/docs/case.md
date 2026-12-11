@@ -42,7 +42,7 @@ The upper shell snaps onto the lower shell. It needs no fasteners or tools. To o
 
 ### Switch (5)
 
-<Shot src="/docs/img/switch" alt="The printed switch: a wide block with a solid front and a raised knob centered on top, and a shorter tab at one end with a small window that fits over the board switch's lever" />
+<Shot src="/docs/img/switch" alt="The printed switch: a bar with a raised knob centered on top and 2 legs underneath, a thick one at the front and a thin one behind, with a notch near one end that fits over the board switch's lever" />
 
 The board's slide switch is tiny. The printed switch fits over its lever and reaches up through the roof slot, so you can work it from outside.
 
@@ -65,9 +65,9 @@ Do this once per glove, with the board, battery and antenna already working from
 4. **Board.** Lower the board onto the 2 standoffs, with the USB-C port and slide switch at the front-wall notches and the motor ports at the back-wall notches. Screw it down with the 2 M2×5 pan-head screws (4).
 5. **Tactor wire leads.** Plug each lead back into its port, as in the [finger-to-port table](/docs/wiring#which-finger-goes-in-which-port). Run each out through its own back-wall notch, without crossing or pinching another.
 6. **Antenna.** Check that the antenna (6) is still plugged into the ESP32-S3 module. Lay it and its cable inside so nothing is pinched when the case closes.
-7. **Switch.** Hook the printed switch (5) over the lower shell's front wall, beside the USB-C port, with its knob pointing up. Its solid front goes outside the wall, and the small window in its tab fits over the slide switch's lever. The board is switched off, so the printed switch sits slid toward the USB-C port.
+7. **Switch.** Hook the printed switch (5) over the lower shell's front wall, beside the USB-C port, with its knob pointing up. Its thick leg goes outside the wall and its thin leg inside, and the notch near its end fits over the slide switch's lever. The board is switched off, so the printed switch sits slid toward the USB-C port.
 
-   <Shot src="/docs/img/case-switch-fitted" alt="The lower shell with the board screwed in and the printed switch fitted, shown in a lighter shade. The switch's solid front hangs outside the lower shell's front wall beside the USB-C port, its knob points up, and the window in its tab sits over the board's slide switch." />
+   <Shot src="/docs/img/case-switch-fitted" alt="The lower shell with the board screwed in and the printed switch fitted, shown in a lighter shade. The switch sits over the lower shell's front wall beside the USB-C port with its thick leg outside, its knob points up, and its notch sits over the board's slide switch." />
 
 8. **Upper shell.** Lower the upper shell (7) straight onto the lower shell. Guide the switch's knob up through the roof slot and the tactor wire leads out through the wide opening at the bottom of its back wall. Press down until both sides click. Check that the USB-C port and status light line up with their openings. Slide the switch to check that it turns the glove on and off through the case.
 9. **Mount.** Thread a strap or small zip ties through the strap loops and fasten the case to the back of the glove. Leave each lead enough slack for a full curl of the fingers.
