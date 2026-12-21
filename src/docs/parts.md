@@ -17,23 +17,27 @@ buy:
 
 ## Order the boards
 
-Order 2 boards, fully assembled, from [JLCPCB](https://jlcpcb.com). Every part comes fitted, so you solder nothing onto the board.
+Order the boards, fully assembled, from the [BlueBuzzah v3 project on PCBWay](https://www.pcbway.com/project/shareproject/BlueBuzzah_v3_b41eeb66.html). Every part comes fitted, so you solder nothing onto the board.
 
-1. Download the PCB files.
+<Shot src="/docs/img/bluebuzzah-v3-pcb" alt="The assembled BlueBuzzah v3 PCB with the ESP32-S3 module on the left, the slide switch at the front edge, and 5 motor ports along the back" caption="The assembled board." />
 
-   <FileButton href="https://github.com/BlueBuzzah/BlueBuzzah-Hardware/releases/download/v3.0.0-beta.0/BlueBuzzah-v3-PCB.zip" label="PCB files (.zip)" early-access />
+1. Open the [BlueBuzzah v3 project on PCBWay](https://www.pcbway.com/project/shareproject/BlueBuzzah_v3_b41eeb66.html).
+2. Under **Purchase**, choose **PCB+Assembly**, then **Add to cart**.
+3. Order 5 boards. PCBWay's minimum order is 5.
+4. Set **SMT Quantity** to 2, 1 for each glove. That's how many boards PCBWay assembles. The other 3 don't need parts fitted.
+5. Review the production files PCBWay sends before you approve them.
 
-   These are early test files. They may change before the full release.
+<Banner tone="warning" title="You must order PCB+Assembly">
 
-   <Shot src="/docs/img/bluebuzzah-v3-pcb" alt="The assembled BlueBuzzah v3 PCB with the ESP32-S3 module on the left, the slide switch at the front edge, and 5 motor ports along the back" caption="The assembled board." />
+**Only PCB** sends bare boards with no parts on them. The build needs 2 assembled boards.
 
-2. Unzip it and open the `JLCPCB` folder. It holds the 3 order files, and `ORDERING-JLCPCB.md` has the full ordering notes.
-3. Start a PCB assembly order at JLCPCB and upload the board files, `BlueBuzzah_v3_JLCPCB_gerbers.zip`. Don't unzip it.
-4. Upload the parts list (`BlueBuzzah_v3_JLCPCB_BOM.csv`) and placement file (`BlueBuzzah_v3_JLCPCB_CPL.csv`) when it asks for assembly.
-5. Set the quantity to 2.
-6. Check that the parts JLCPCB sources match the parts list before you pay.
+</Banner>
 
-To order from PCBWay instead, use the `PCBWay` folder and follow its `ORDERING-PCBWAY.md`. Don't mix the two folders' files.
+To order from another maker, download the PCB files.
+
+<FileButton href="https://github.com/BlueBuzzah/BlueBuzzah-Hardware/releases/download/v3.0.0-beta.0/BlueBuzzah-v3-PCB.zip" label="PCB files (.zip)" early-access />
+
+These are early test files. They may change before the full release.
 
 ## Buy the parts
 
@@ -97,7 +101,7 @@ These are rough ranges per pair. They change with supplier, quantity and shippin
 
 | Category | Estimated range | Why it varies |
 | --- | --- | --- |
-| Boards (2) | $100–250 | JLCPCB's assembly setup fees dominate at low quantity. |
+| Boards (2) | $100–250 | Assembly setup fees dominate at low quantity. |
 | LRA motors (8) | $15–35 | Pricing varies by distributor and quantity. |
 | Compression springs, printed tactor parts and cases | $10–150 | It costs little if you own a printer, and more with a print service. |
 | Batteries (2) | $10–30 | Capacity and connector options change the price. |
