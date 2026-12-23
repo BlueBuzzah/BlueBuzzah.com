@@ -35,7 +35,7 @@ Order the boards, fully assembled, from the [BlueBuzzah v3 project on PCBWay](ht
 
 To order from another maker, download the PCB files.
 
-<FileButton href="https://github.com/BlueBuzzah/BlueBuzzah-Hardware/releases/download/v3.0.0-beta.0/BlueBuzzah-v3-PCB.zip" label="PCB files (.zip)" early-access />
+<FileButton href="https://github.com/BlueBuzzah/BlueBuzzah-Hardware/releases/latest/download/BlueBuzzah-v3-PCB.zip" label="PCB files (.zip)" early-access />
 
 These are early test files. They may change before the full release.
 
@@ -53,7 +53,7 @@ Wait to buy the gloves until you've built a tactor in [stage 3](/docs/tactors), 
 
 Every print model is in 1 download: the print file (`BlueBuzzah-v3-parts.3mf`) and an STL file for each part.
 
-<FileButton href="https://github.com/BlueBuzzah/BlueBuzzah-Hardware/releases/download/v3.0.0-beta.0/BlueBuzzah-v3-parts.zip" label="3D-printed parts (.zip)" early-access />
+<FileButton href="https://github.com/BlueBuzzah/BlueBuzzah-Hardware/releases/latest/download/BlueBuzzah-v3-parts.zip" label="3D-printed parts (.zip)" early-access />
 
 These are early test files. They may change before the full release.
 
